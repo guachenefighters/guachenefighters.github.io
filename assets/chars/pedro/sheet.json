@@ -1,0 +1,648 @@
+{
+  "imagen": "pedro_hoja.png",
+  "atlas": "pedro_hoja_atlas.json",
+  "columnas": 6,
+  "filas": 49,
+  "nota": "frame de la fila r, columna c = nombre r*columnas+c en el atlas; su pivote son los pies",
+  "animaciones": [
+    {
+      "nombre": "quieto",
+      "fps": 4,
+      "bucle": true,
+      "fila": 0,
+      "frames": 4
+    },
+    {
+      "nombre": "caminar",
+      "fps": 10,
+      "bucle": true,
+      "fila": 1,
+      "frames": 6
+    },
+    {
+      "nombre": "saltar",
+      "fps": 10,
+      "bucle": false,
+      "fases": {
+        "impulso": [
+          0
+        ],
+        "subida": [
+          1
+        ],
+        "aire": [
+          2
+        ],
+        "caida": [
+          3,
+          4
+        ],
+        "aterrizaje": [
+          5
+        ]
+      },
+      "fila": 2,
+      "frames": 6
+    },
+    {
+      "nombre": "agacharse",
+      "fps": 10,
+      "bucle": false,
+      "fases": {
+        "bajando": [
+          0,
+          1
+        ],
+        "agachado_bucle": [
+          2,
+          3
+        ]
+      },
+      "fila": 3,
+      "frames": 4
+    },
+    {
+      "nombre": "dash_adelante",
+      "fps": 14,
+      "bucle": false,
+      "fila": 4,
+      "frames": 3
+    },
+    {
+      "nombre": "dash_atras",
+      "fps": 14,
+      "bucle": false,
+      "fila": 5,
+      "frames": 3
+    },
+    {
+      "nombre": "bloqueo",
+      "fps": 14,
+      "bucle": false,
+      "fila": 6,
+      "frames": 2
+    },
+    {
+      "nombre": "bloqueo_agachado",
+      "fps": 14,
+      "bucle": false,
+      "fila": 7,
+      "frames": 2
+    },
+    {
+      "nombre": "golpe_alto",
+      "fps": 12,
+      "bucle": false,
+      "fila": 8,
+      "frames": 3
+    },
+    {
+      "nombre": "golpe_agachado",
+      "fps": 12,
+      "bucle": false,
+      "fila": 9,
+      "frames": 3
+    },
+    {
+      "nombre": "lanzado",
+      "fps": 10,
+      "bucle": false,
+      "fila": 10,
+      "frames": 3
+    },
+    {
+      "nombre": "suelo",
+      "fps": 6,
+      "bucle": false,
+      "fila": 11,
+      "frames": 3
+    },
+    {
+      "nombre": "levantarse",
+      "fps": 12,
+      "bucle": false,
+      "fila": 12,
+      "frames": 4
+    },
+    {
+      "nombre": "victoria",
+      "fps": 8,
+      "bucle": false,
+      "fila": 13,
+      "frames": 4
+    },
+    {
+      "nombre": "derrota",
+      "fps": 8,
+      "bucle": false,
+      "fila": 14,
+      "frames": 4
+    },
+    {
+      "nombre": "a_R1",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 15,
+      "frames": 4
+    },
+    {
+      "nombre": "a_R2",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 16,
+      "frames": 4
+    },
+    {
+      "nombre": "a_F1",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 17,
+      "frames": 4
+    },
+    {
+      "nombre": "a_F2",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 18,
+      "frames": 4
+    },
+    {
+      "nombre": "a_F3",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 19,
+      "frames": 4
+    },
+    {
+      "nombre": "a_F4",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 20,
+      "frames": 4
+    },
+    {
+      "nombre": "a_C1",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 21,
+      "frames": 4
+    },
+    {
+      "nombre": "a_F6",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 22,
+      "frames": 3
+    },
+    {
+      "nombre": "a_F7",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 23,
+      "frames": 3
+    },
+    {
+      "nombre": "a_C2",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 24,
+      "frames": 3
+    },
+    {
+      "nombre": "a_J1",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 25,
+      "frames": 3
+    },
+    {
+      "nombre": "a_J2",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 26,
+      "frames": 3
+    },
+    {
+      "nombre": "a_J3",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 27,
+      "frames": 3
+    },
+    {
+      "nombre": "a_SPD",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 28,
+      "frames": 3
+    },
+    {
+      "nombre": "a_E4",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 29,
+      "frames": 3
+    },
+    {
+      "nombre": "a_E6",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 30,
+      "frames": 3
+    },
+    {
+      "nombre": "a_JE",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 31,
+      "frames": 3
+    },
+    {
+      "nombre": "a_F5",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0
+        ],
+        "activo": [
+          1,
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 32,
+      "frames": 3
+    },
+    {
+      "nombre": "a_R3",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0
+        ],
+        "activo": [
+          1,
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 33,
+      "frames": 3
+    },
+    {
+      "nombre": "a_SPF",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0
+        ],
+        "activo": [
+          1,
+          2
+        ],
+        "regreso": []
+      },
+      "fila": 34,
+      "frames": 3
+    },
+    {
+      "nombre": "a_E5",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1
+        ],
+        "activo": [
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 35,
+      "frames": 4
+    },
+    {
+      "nombre": "a_THROW",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0
+        ],
+        "activo": [
+          1,
+          2,
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 36,
+      "frames": 4
+    },
+    {
+      "nombre": "a_SP",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1,
+          2
+        ],
+        "activo": [
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 37,
+      "frames": 4
+    },
+    {
+      "nombre": "a_SUPER",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "activo": [
+          3
+        ],
+        "regreso": []
+      },
+      "fila": 38,
+      "frames": 4
+    },
+    {
+      "nombre": "a_OBJ",
+      "fps": 12,
+      "bucle": false,
+      "fases": {
+        "arranque": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "activo": [
+          4,
+          5
+        ],
+        "regreso": []
+      },
+      "nota": "agarra un objeto del mapa y lo lanza",
+      "fila": 39,
+      "frames": 6
+    },
+    {
+      "nombre": "apertura",
+      "fps": 10,
+      "bucle": false,
+      "nota": "empieza el combate",
+      "fila": 40,
+      "frames": 6
+    },
+    {
+      "nombre": "toca",
+      "fps": 8,
+      "bucle": true,
+      "nota": "para la batalla de ritmo",
+      "fila": 41,
+      "frames": 4
+    },
+    {
+      "nombre": "proy_SP",
+      "fps": 10,
+      "bucle": true,
+      "fila": 42,
+      "frames": 3
+    },
+    {
+      "nombre": "fx_impacto",
+      "fps": 12,
+      "bucle": false,
+      "fila": 43,
+      "frames": 1
+    },
+    {
+      "nombre": "fx_grieta",
+      "fps": 12,
+      "bucle": false,
+      "fila": 44,
+      "frames": 4
+    },
+    {
+      "nombre": "fx_C2",
+      "fps": 9,
+      "bucle": false,
+      "fila": 45,
+      "frames": 5
+    },
+    {
+      "nombre": "fx_F5",
+      "fps": 6.7,
+      "bucle": false,
+      "fila": 46,
+      "frames": 5
+    },
+    {
+      "nombre": "fx_E5",
+      "fps": 6.7,
+      "bucle": false,
+      "fila": 47,
+      "frames": 5
+    },
+    {
+      "nombre": "fx_F7",
+      "fps": 11,
+      "bucle": false,
+      "fila": 48,
+      "frames": 6
+    }
+  ]
+}
